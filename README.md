@@ -1,3 +1,56 @@
+Air Quality Index (AQI) and Weather Forecast Application
+
+Project Description
+
+This is a responsive, mobile-first web application that provides:
+    Real-time Air Quality Index (AQI) for searched or current locations.
+    A 5-day weather forecast for searched locations.
+    Favorites functionality to save and revisit locations.
+    An interactive map displaying AQI information with color-coded markers.
+
+The project is built with React.js, making use of modern JavaScript and CSS for a dynamic, visually appealing user experience.
+Features
+    Search for AQI and weather forecast by city name.
+    Automatically fetch AQI and weather for the user's current location.
+    Save favorite cities and view their AQI with one click.
+    Interactive map with color-coded AQI markers.
+    Clean and responsive design tested for mobile devices.
+
+Technologies Used
+    React.js: For building the user interface.
+    React Router: For SPA navigation.
+    Leaflet.js: For interactive maps.
+    OpenWeatherMap API: To fetch AQI and weather data.
+    Toastify.js: For notifications.
+    Custom CSS: For styling and responsive design.
+
+How to Use
+    Home Page:
+        The app fetches AQI and weather for the current location or a default city (New York).
+        Use the search bar to find AQI and weather for other cities.
+
+    Favorites:
+        Save cities using the "Bookmark" icon.
+        Access saved cities in the "Favorites" tab.
+        Click the "View" button to revisit a city's AQI and weather.
+
+    Interactive Map:
+        View AQI markers on the map. The color represents the AQI level.
+    
+Future Enhancements
+    Historical AQI Graphs:
+        Display AQI trends over the past week or month using interactive graphs.
+        Integrate data visualization libraries like Chart.js or D3.js for dynamic charts.
+
+    AQI Forecast Analysis:
+        Predict future AQI levels based on historical and real-time data.
+        Provide visual insights into air quality trends for informed decision-making.
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

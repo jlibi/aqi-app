@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.favorites-page {
+  padding: 10px;
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+}
+
+/* .favorites-page {
+  background-color: #000000;
+  color: #ffffff;
+} */
+
+.favorites-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.favorite-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.favorite-info p {
+  margin: 5px 0;
+  font-size: 16px;
+  text-align: left;
+}
+
+.favorite-actions button {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  margin-bottom: 4px;
+  padding: 6px 5px;
+  font-size: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #333333;
+  transition: background-color 0.3s ease;
+}
+
+.favorite-actions button:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+}
+
+.close-btn {
+  font-size: 18px;
+  color: #000;
+}

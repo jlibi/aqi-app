@@ -1,0 +1,13 @@
+#aqi-info {
+  padding: 20px;
+  text-align: center;
+}
+
+#aqi-info h2 {
+  margin-bottom: 10px;
+}
+
+#aqi-info p {
+  font-size: 18px;
+  margin: 5px 0;
+}

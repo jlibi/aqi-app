@@ -1,0 +1,63 @@
+/* Default Header Styles */
+header {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Black Header Styles */
+header.black-header {
+  background-color: #000000;
+  color: #ffffff; 
+}
+
+.header.transparent-header {
+  color: #000000; 
+}
+
+/* Search Container (Global for reuse) */
+.search-container {
+  margin-top: 10px;
+}
+
+.search-container input {
+  padding: 7px;
+  font-size: 14px;
+  border-radius: 7px 0 0 7px;
+  background-color: #333333;
+  border: none;
+  color: aliceblue;
+  width: 80%;
+}
+
+.search-container input:disabled {
+  background-color: #555555;
+  color: #dddddd;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.search-container button {
+  padding: 7px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 0 7px 7px 0;
+  border: none;
+  background-color: #555555;
+  color: #ffffff;
+  margin-left: 1px;
+  transition: background-color 0.3s ease;
+}
+
+.search-container button img {
+  width: 10px; 
+  height: 10px;
+}
+
+.search-container button:hover {
+  background-color: #444444;
+}
+
+.search-container button:disabled {
+  cursor: not-allowed;
+  background-color: #777777;
+  opacity: 0.6;
+}
